@@ -1,0 +1,30 @@
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\bin\Debug\Omus_Midterm-Activity.exe.config
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\bin\Debug\Omus_Midterm-Activity.exe
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\bin\Debug\Omus_Midterm-Activity.pdb
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity.csproj.AssemblyReference.cache
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\MainWindow.g.cs
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\App.g.cs
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity_MarkupCompile.cache
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity_MarkupCompile.lref
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\MainWindow.baml
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity.g.resources
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm_Activity.Properties.Resources.resources
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity.csproj.GenerateResource.cache
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity.csproj.CoreCompileInputs.cache
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity.exe
+C:\Users\Diane Angela Omus\OneDrive\Documents\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity.pdb
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\bin\Debug\Omus_Midterm-Activity.exe.config
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\bin\Debug\Omus_Midterm-Activity.exe
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\bin\Debug\Omus_Midterm-Activity.pdb
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity.csproj.AssemblyReference.cache
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\MainWindow.g.cs
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\App.g.cs
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity_MarkupCompile.cache
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity_MarkupCompile.lref
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\MainWindow.baml
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity.g.resources
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm_Activity.Properties.Resources.resources
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity.csproj.GenerateResource.cache
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity.csproj.CoreCompileInputs.cache
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity.exe
+C:\Users\25-002s\source\repos\Omus_Activity_Exam\Omus_Midterm-Activity\Omus_Midterm-Activity\obj\Debug\Omus_Midterm-Activity.pdb

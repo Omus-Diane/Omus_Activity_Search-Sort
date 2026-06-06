@@ -1,0 +1,87 @@
+﻿<Window x:Class="Omus_Midterm_Activity.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Omus_Midterm_Activity"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="500" Width="900">
+    <Grid>
+        <TextBlock HorizontalAlignment="Left" Margin="376,21,0,0" TextWrapping="Wrap" Text="Shopping Cart System" VerticalAlignment="Top" FontSize="18" FontWeight="Bold" 
+               TextAlignment="Center" FontFamily="Inter"/>
+
+        <TextBlock HorizontalAlignment="Left" Margin="182,59,0,0" TextWrapping="Wrap" Text="Available Items" VerticalAlignment="Top" FontSize="15" FontWeight="Bold" 
+       TextAlignment="Center" FontFamily="Inter"/>
+
+        <DataGrid HorizontalAlignment="Left" Height="166" Margin="19,82,0,0" VerticalAlignment="Top" Width="431"
+      Background="LightGray" x:Name="AvailableItemsGrid" ItemsSource="{Binding Items}" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Product ID" Binding="{Binding ProductID}"  Width="*" />
+                <DataGridTextColumn Header="Product Name" Binding="{Binding ProductName}" Width="*"/>
+                <DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="*"/>
+                <DataGridTextColumn Header="Price" Binding="{Binding Price}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <TextBlock HorizontalAlignment="Left" Margin="625,61,0,0" TextWrapping="Wrap" Text="Shopping Cart" VerticalAlignment="Top" FontSize="15" FontWeight="Bold" 
+               TextAlignment="Center" FontFamily="Inter" RenderTransformOrigin="1.852,0.488"/>
+        <DataGrid HorizontalAlignment="Left" Height="166" Margin="470,82,0,0" VerticalAlignment="Top" Width="409"
+              Background="LightGray" x:Name="ShoppingCartGrid" ItemsSource="{Binding Carts}" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Product ID" Binding="{Binding ProductID}" Width="*" />
+                <DataGridTextColumn Header="Product Name" Binding="{Binding ProductName}" Width="*"/>
+                <DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="*"/>
+                <DataGridTextColumn Header="Price" Binding="{Binding Price}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Margin="19,273,0,0" VerticalAlignment="Top">
+
+            <StackPanel Margin="5">
+                <TextBlock Text="ID"/>
+                <TextBox x:Name="txtID" Width="130"/>
+            </StackPanel>
+
+            <StackPanel Margin="5">
+                <TextBlock Text="Name"/>
+                <TextBox x:Name="txtName" Width="130"/>
+            </StackPanel>
+
+            <StackPanel Margin="5">
+                <TextBlock Text="Description"/>
+                <TextBox x:Name="txtDescription" Width="130"/>
+            </StackPanel>
+
+            <StackPanel Margin="5">
+                <TextBlock Text="Price"/>
+                <TextBox x:Name="txtPrice" Width="130"/>
+            </StackPanel>
+
+            <StackPanel Margin="5">
+                <TextBlock Text="Search"/>
+                <TextBox x:Name="txtSearch" Width="130" TextChanged="txtSearch_TextChanged"/>
+            </StackPanel>
+
+            <StackPanel Margin="5">
+                <TextBlock Text="Sort"/>
+                <ComboBox x:Name="cmbSort" Width="130" Height="20" SelectionChanged="cmbSort_SelectionChanged">
+                    <ComboBoxItem Content="ID Ascending"/>
+                    <ComboBoxItem Content="ID Descending"/>
+                    <ComboBoxItem Content="Name A-Z"/>
+                    <ComboBoxItem Content="Name Z-A"/>
+                    <ComboBoxItem Content="Price Low to High"/>
+                    <ComboBoxItem Content="Price High to Low"/>
+                </ComboBox>
+            </StackPanel>
+
+        </StackPanel>
+
+        <WrapPanel HorizontalAlignment="Center" Margin="0,336,0,0" VerticalAlignment="Top">
+            <Button Content="Add Item" Width="90" Margin="5" Click="addItemButton_Click"/>
+            <Button Content="Remove" Width="90" Margin="5" Click="removeButton_Click"/>
+            <Button Content="Clear" Width="90" Margin="5" Click="clearButton_Click"/>
+            <Button Content="Add to Cart" Width="90" Margin="5" Click="addToCartButton_Click"/>
+        </WrapPanel>
+
+    </Grid>
+</Window>
